@@ -52,4 +52,44 @@ git checkout skill-ecom-chn
 
 ---
 
-## English
+
+GoodBuy is a shopping assistant project focused on real consumer decision-making.
+
+### Use Cases
+
+GoodBuy is better suited for questions like these:
+
+- "I am renting and I am not sure whether I should buy a robot vacuum or a regular vacuum cleaner."
+- "If I may or may not resell it in the future, should I buy brand-new Product A or second-hand Product B now?"
+- "Will recent industry developments affect the price or purchase value of this category? Should I wait a bit longer?"
+
+### Quick Start
+
+If you want to explore the implementation for a specific scenario, it is recommended to switch directly to the corresponding branch:
+
+```bash
+git clone https://github.com/Meoooww/GoodBuy.git
+cd GoodBuy
+git checkout skill-ecom-chn
+```
+
+If a branch already contains an implementation, please read the documentation and examples in that branch first.
+
+### Current Scope
+
+This repository uses a branch-per-scenario structure.
+
+Different shopping scenarios are implemented in separate branches to avoid mixing completely different decision logic together. For example:
+
+- `skill-ecom-chn`: shopping assistant for Chinese domestic e-commerce
+- `skill-ecom-global`: global shopping assistant (planned)
+
+The `main` branch serves as the project entry point and explains the project's positioning, scope, and future plans.
+
+### Design Principles
+
+Simple and elegant.
+
+### Contributing
+
+Issues and pull requests are welcome.
